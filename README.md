@@ -162,8 +162,9 @@ You can run the entire app (frontend + backend + MongoDB) locally with Docker Co
 - Backend tests use `mongodb-memory-server` for fast, CI-friendly integration testing.
 - E2E tests run against a dedicated MongoDB 6 container.
 
-## AI Workflow Detail:
-  Utilized AI to brainstorm the communication contract between React and Express, ensuring type safety across the stack. I leveraged AI-driven insights to generate comprehensive Cypress test scenarios and optimize Docker configurations, ensuring environment parity and a streamlined development-to-CI pipeline.
+## AI-Assisted Engineering & Validation
+
+AI served as an engineering sparring partner to cross-check React and Express data contracts, identify edge cases for Jest API integration coverage, and keep Cypress focused on critical end-to-end user flows. AI was also used to review the Docker Compose setup and refine the configuration for consistent behavior across local development and CI.
 
 ## Port Mapping & Environment Isolation
 
