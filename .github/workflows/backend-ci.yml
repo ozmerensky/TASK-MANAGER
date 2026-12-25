@@ -28,6 +28,10 @@ jobs:
         working-directory: backend
         run: npm ci
 
+      - name: Security audit
+        working-directory: backend
+        run: npm audit --omit=dev --audit-level=high
+
       - name: Run backend tests with coverage
         working-directory: backend
         env:
