@@ -39,6 +39,10 @@ jobs:
         working-directory: frontend
         run: npm ci
 
+      - name: Security audit
+        working-directory: frontend
+        run: npm audit --omit=dev --audit-level=high
+
       - name: Install backend dependencies
         working-directory: backend
         run: npm ci
